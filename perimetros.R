@@ -1,2 +1,4 @@
-L<-2
-Perimetro<-4*L
+
+Perimetro<function(L){
+  return(4*L)
+}
