@@ -27,3 +27,10 @@ b<-1
 area3<-(a+b)/2
 ```
 
+Calcular area rectangulo
+```{r}
+a<-2
+b<-1
+area4<-2*a+2*b
+```
+
