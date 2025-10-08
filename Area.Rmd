@@ -14,3 +14,9 @@ r<-0.5
 area<-pi*(r^2)
 ```
 
+Calcular area cuadrado
+```{r}
+a<-2
+area2<-a^4
+```
+
