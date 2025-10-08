@@ -20,3 +20,10 @@ a<-2
 area2<-a^4
 ```
 
+Calcular area triangulo
+```{r}
+a<-2
+b<-1
+area3<-(a+b)/2
+```
+
