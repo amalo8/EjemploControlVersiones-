@@ -34,3 +34,11 @@ b<-1
 area4<-2*a+2*b
 ```
 
+Calcular area trapecio
+```{r}
+B<-2
+b<-1
+H<-4
+area4<-(B+b)/2*H
+```
+
