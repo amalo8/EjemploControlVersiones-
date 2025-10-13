@@ -7,6 +7,6 @@ LongCircunf<function(R){
   return(2*3.14159*R)
 }
 
-PerimetroRectangulo<function(A,B){
-  return(A*B)
+PerimetroRectangulo<function(L,l){
+  return(2*(L+l))
 }
